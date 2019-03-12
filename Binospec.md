@@ -1,0 +1,1 @@
+This page will hold pertinent information on Binospec.
