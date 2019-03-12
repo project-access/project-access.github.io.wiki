@@ -1,1 +1,1 @@
-This page will hold information on acccessing emu.
+This page will hold information on accessing emu.
