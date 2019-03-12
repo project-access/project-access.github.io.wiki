@@ -3,25 +3,25 @@
 # Targets
 
 [Target List](https://github.com/project-access/project-access.github.io/wiki/Target-List)
-Masks
+[Masks](https://github.com/project-access/project-access.github.io/wiki/Masks)
 
 # Observations
 
-Observing Schedule
+[Observing Schedule](https://github.com/project-access/project-access.github.io/wiki/Observing-Schedule)
 
 # Instruments
 
-Magellan/IMACS
+[Magellan/IMACS](https://github.com/project-access/project-access.github.io/wiki/IMACS)
 
-MMT/Binospec
+[MMT/Binospec](https://github.com/project-access/project-access.github.io/wiki/Binospec)
 
 # Data
 
-emu
+[emu](https://github.com/project-access/project-access.github.io/wiki/emu)
 
 # Data Reduction
 
-tepspec
+[tepspec](https://github.com/project-access/project-access.github.io/wiki/tepspec)
 
 # Systematics Models
 
