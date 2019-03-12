@@ -1,1 +1,1 @@
-This page will hold pertinent information on IMACS.
+This page will hold hard-won information on IMACS.
