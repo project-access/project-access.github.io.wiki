@@ -4,4 +4,4 @@
 
 This wiki holds our institutional knowledge for Project ACCESS.
 
-We should use [Slack](https://exoaccess.slack.com/) for day-to-day communications and store important information (compiled lists of observations to-date, observing protocols, known issues with data, etc.) here for future reference and easy _access_.
+We should use [Slack](https://exoaccess.slack.com/) for day-to-day communications and store important information (e.g., compiled lists of observations to-date, observing protocols, known issues with data, etc.) here for future reference and easy _access_.
