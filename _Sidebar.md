@@ -3,6 +3,7 @@
 # Targets
 
 [Target List](https://github.com/project-access/project-access.github.io/wiki/Target-List)
+Masks
 
 # Observations
 
@@ -13,10 +14,6 @@ Observing Schedule
 Magellan/IMACS
 
 MMT/Binospec
-
-# Masks
-
-Mask Database
 
 # Data
 
