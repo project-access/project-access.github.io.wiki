@@ -79,6 +79,7 @@ rclone sync -P --drive-server-side-across-configs=true shared:<FOLDER NAME>
 ACCESS:IMACS/<TARGET>/<UT DATE>
 ```
 
+The `--dry-run` flag can also be appended to preview what data will be transferred first.
 More information about the flags used above and other possible flags can be found
 [here](https://rclone.org/flags/), or with `man rclone` and then hitting `/` to start a
 search. Briefly: `-P` displays real-time transfer statistics and progress and
