@@ -93,6 +93,11 @@ Finally, if remote observations are being done and we would like to periodically
 data uploaded to LCO with our ACCESS directory, `watch -n X` can be prepended to the above
 command to re-run it every X seconds.
 
+**UPDATE**: The new syntax for directly syncing from a shared folder is now up!
+```
+rclone sync -P <google drive remote here>,shared_with_me:<path in shared folder> <destination>
+```
+
 #### ACCESS to local computer
 Downloading the data to a local computer is much more straightforward. The following
 command:
